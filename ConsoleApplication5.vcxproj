@@ -126,10 +126,18 @@
     <ClCompile Include="ConsoleApplication5.cpp" />
     <ClCompile Include="Date.cpp" />
     <ClCompile Include="NumberArray.cpp" />
+    <ClCompile Include="ParkedCar.cpp" />
+    <ClCompile Include="ParkedCar.h" />
+    <ClCompile Include="ParkingMeter.cpp" />
+    <ClCompile Include="ParkingMeter.h" />
+    <ClCompile Include="ParkingTicket.cpp" />
+    <ClCompile Include="PoliceOfficer.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Date.h" />
     <ClInclude Include="Numberarray.h" />
+    <ClInclude Include="ParkingTicket.h" />
+    <ClInclude Include="PoliceOfficer.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
