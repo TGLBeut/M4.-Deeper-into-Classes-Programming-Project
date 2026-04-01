@@ -1,69 +1,38 @@
 //ConsoleApplication5.cpp : This file contains the 'main' function. Program execution begins and ends there.
 //Programmer: Sean Greene
-//Program: The Rule of Three: Implementing a Copy Constructor, Assignment Operator, and Destructor for a Class Managing Dynamic Memory
+//Program: Operator Overloading Program
 //Date: 3/31/2026
 //Requirements: 
 
 #include <iostream>
-#include "Numberarray.h"
+#include "Date.h"
 using namespace std;
 
 int main() {
 
-    Numberarray a(5);
-    for (int i = 0; i < 5; i++) {
-        a.setNumber(i, i + 1);
-    }
+    Date d1;
+    Date d2(4, 18, 2014);
 
-    Numberarray b(a);
+    cout << d1 << endl;
+    cout << d2 << endl;
 
-    cout << "Original a: ";
-    a.show();
+    Date d3(4, 10, 2014);
+    cout << (d2 - d3) << " days\n";
 
-    cout << "Copied b: ";
-    b.show();
+  
+    Date d4(12, 31, 2024);
+    cout << d4++ << endl;
+    cout << d4 << endl;
 
-    a.setNumber(0, 100);
+    cout << --d4 << endl;
 
-    cout << "\nAfter modifying a:\n";
-    cout << "a: ";
-    a.show();
-    cout << "b (won't change): ";
-    b.show();
+    Date d5(2, 29, 2008);
+    cout << ++d5 << endl;
+    cout << --d5 << endl;
 
-    Numberarray c(5);
-    c = a;
-
-    cout << "\nAfter assignment c = a:\n";
-    cout << "c: ";
-    c.show();
-
-    c.setNumber(1, 200);
-
-    cout << "\nAfter modifying c:\n";
-    cout << "a (won't change): ";
-    a.show();
-    cout << "c: ";
-    c.show();
-
-    Numberarray d(3);
-    d = a;
-
-    cout << "\nAfter assigning different sizes (d = a):\n";
-    d.show();
-
-    a = a;
-
-    cout << "\nAfter self-assignment (a = a):\n";
-    a.show();
-
-    {
-        Numberarray temp(2);
-        temp.setNumber(0, 10);
-        temp.setNumber(1, 20);
-    }
+    Date inputDate;
+    cin >> inputDate;
+    cout << inputDate << endl;
 
     return 0;
 }
-
-
